@@ -11,5 +11,7 @@ This project was developed as part of our final requirements for a bachelor's de
 - [Getting Started](./Getting-Started.md)
 - [Usage](./Usage.md)
 - [Architecture](./Architecture.md)
+- [UseCase Diagram](./UseCase.md)
 - [Roadmap](./Roadmap.md)
+- [Members](./Members.md)
 - [Contact & Support](./Contact-Support.md)
