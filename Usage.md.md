@@ -6,7 +6,7 @@
 
 To begin using the app, pass the anti-bot captcha check:
 
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/IMG-20250616-WA0019.jpg?raw=true" alt="Mobile App Captcha" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/IMG-20250616-WA0019.jpg?raw=true" alt="Mobile App Captcha" width="300">
 
 ---
 
@@ -15,8 +15,8 @@ To begin using the app, pass the anti-bot captcha check:
 Navigate to the registration screen and select your role.  
 Security personnel are required to provide security credentials in addition to a valid citizen ID.
 
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/IMG-20250616-WA0016.jpg?raw=true" alt="Role Selection" width="300">
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/IMG-20250616-WA0018.jpg?raw=true" alt="Register Form" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/IMG-20250616-WA0016.jpg?raw=true" alt="Role Selection" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/IMG-20250616-WA0018.jpg?raw=true" alt="Register Form" width="300">
 
 ---
 
@@ -31,7 +31,7 @@ Once confirmed, your account will be reviewed by an admin. You will receive an a
 
 Once approved, you can log in to your account:
 
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/IMG-20250616-WA0020.jpg?raw=true" alt="Login Screen" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/IMG-20250616-WA0020.jpg?raw=true" alt="Login Screen" width="300">
 
 ---
 
@@ -39,7 +39,7 @@ Once approved, you can log in to your account:
 
 From the user dashboard, select **"Start Ride"** to begin safe navigation to your destination:
 
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/IMG-20250616-WA0017.jpg?raw=true" alt="User Dashboard" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/IMG-20250616-WA0017.jpg?raw=true" alt="User Dashboard" width="300">
 
 ---
 
@@ -50,11 +50,11 @@ From the user dashboard, select **"Start Ride"** to begin safe navigation to you
 - **Red zones** indicate dangerous areas and should be avoided.
 - **Event markers** show locations of reported incidents.
 
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/IMG-20250616-WA0014.jpg?raw=true" alt="Location Search" width="300">
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/IMG-20250616-WA0011.jpg?raw=true" alt="Navigation View" width="300">
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/IMG-20250616-WA0013.jpg?raw=true" alt="Driving View" width="300">
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/IMG-20250616-WA0012.jpg?raw=true" alt="Report Event" width="300">
-<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/Screenshot%202025-06-16%20171406.png?raw=true" alt="Event Details" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/IMG-20250616-WA0014.jpg?raw=true" alt="Location Search" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/IMG-20250616-WA0011.jpg?raw=true" alt="Navigation View" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/IMG-20250616-WA0013.jpg?raw=true" alt="Driving View" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/IMG-20250616-WA0012.jpg?raw=true" alt="Report Event" width="300">
+<img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/Screenshot%202025-06-16%20171406.png?raw=true" alt="Event Details" width="300">
 
 ---
 
@@ -80,8 +80,8 @@ To log in, use the credentials provided to you. Once logged in, the admin dashbo
    - Feature to modify the map’s dangerous areas (currently under development)
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/Screenshot%202025-06-17%20162011.png?raw=true" alt="Admin Login" width="800">
-  <img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/Screenshot%202025-06-16%20171059.png?raw=true" alt="User and Event Management" width="800">
-  <img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/Screenshot%202025-06-17%20161048.png?raw=true" alt="Create New Event" width="800">
-  <img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/Screenshot%202025-06-17%20160726.png?raw=true" alt="Event Details View" width="800">
+  <img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/Screenshot%202025-06-17%20162011.png?raw=true" alt="Admin Login" width="800">
+  <img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/Screenshot%202025-06-16%20171059.png?raw=true" alt="User and Event Management" width="800">
+  <img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/Screenshot%202025-06-17%20161048.png?raw=true" alt="Create New Event" width="800">
+  <img src="https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/Screenshot%202025-06-17%20160726.png?raw=true" alt="Event Details View" width="800">
 </div>
