@@ -7,8 +7,8 @@ The following diagram presents the main use cases for the three types of users i
 - **Admins** – System administrators who manage users, events, and platform settings.
 
 ## Use Case Overview
-![Use Case Diagram](https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/Use_Case_Diagram.png?raw=true)
+![Use Case Diagram](https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/Use_Case_Diagram.png?raw=true)
 
-> Click [here](https://github.com/NatanProtector/accompanying-friend-final-project/blob/small-visual-changes/screenshots/Use_Case_Diagram.png?raw=true) to view the full-size image.
+> Click [here](https://github.com/NatanProtector/accompanying-friend-final-project/blob/main/screenshots/Use_Case_Diagram.png?raw=true) to view the full-size image.
 
 ---
